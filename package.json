@@ -1,0 +1,20 @@
+{
+  "name": "undangan-digital",
+  "version": "1.0.0",
+  "description": "Wedding invitation digital website",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for static site'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "wedding",
+    "invitation"
+  ],
+  "author": "Pebrin & Hanna",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
